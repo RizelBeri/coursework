@@ -167,15 +167,13 @@ void testWithStdSort() {
   auto start = high_resolution_clock::now();
   sorter.sort(custom.data(), custom.size(), SortAlgorithm::Quick);
   auto end = high_resolution_clock::now();
-  cout << "Custom QuickSort time: "
-       << duration<double, milli>(end - start).count() << " ms\n";
+  cout << "Custom QuickSort time: "<< duration<double, milli>(end - start).count() << " ms\n";
 
   // Стандартна бібліотечна функція std::sort
   start = high_resolution_clock::now();
   sort(stl.begin(), stl.end());
   end = high_resolution_clock::now();
-  cout << "std::sort time: " << duration<double, milli>(end - start).count()
-       << " ms\n";
+  cout << "std::sort time: " << duration<double, milli>(end - start).count()<< " ms\n";
 
   // Перевіряємо, чи результати сортування збігаються
   cout << "Results are identical: " << ((custom == stl) ? "YES" : "NO") << endl;

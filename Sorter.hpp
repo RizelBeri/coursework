@@ -49,7 +49,7 @@ private:
     void merge(T* arr, int left, int mid, int right, SortPolicy pol) const; //  Злиття двох відсортованих частин масиву.
 };
 
-// === РЕАЛІЗАЦІЯ === 
+//  РЕАЛІЗАЦІЯ  
 
 template < typename T >
 Sorter<T>::Sorter() {}
@@ -98,7 +98,7 @@ void Sorter<T>::sort(T* arr, size_t size, SortAlgorithm algo, SortPolicy policy)
     }
 }
 
-// === Bubble Sort ===
+// Bubble Sort 
 /* Алгоритм: Повторно проходить масив, обмінюючи сусідні елементи,доки масив не стане впорядкованим.
         arr - масив
         size - розмір масиву
@@ -112,7 +112,7 @@ void Sorter<T>::bubbleSort(T* arr, size_t size, SortPolicy pol) const {
                 swap(arr[j], arr[j + 1]);
 }
 
-// === Quick Sort ===
+// Quick Sort 
 /* Алгоритм: Рекурсивно ділить масив на частини відносно опорного елемента та впорядковує їх.
         left/right - межі підмасиву*/
 template < typename T >
@@ -136,7 +136,7 @@ void Sorter<T>::quickSort(T* arr, int left, int right, SortPolicy pol) const {
     if (i < right) quickSort(arr, i, right, pol);
 }
 
-// === Merge Sort ===
+// Merge Sort
 /* Алгоритм: Рекурсивно ділить масив на половини, сортує їх, а потім зливає у відсортований масив.*/
 template < typename T >
 void Sorter<T>::mergeSort(T* arr, int left, int right, SortPolicy pol) const {
